@@ -5,5 +5,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 
-*Fixed user input when prompt. [[#6](https://github.com/zutmkr/dorothysDungeon/pull/6)] 
+*Fixed user input when prompt. [[#6](https://github.com/zutmkr/dorothysDungeon/pull/6)]  
 *Menu is formatted and version is taken from config file. [[#7](https://github.com/zutmkr/dorothysDungeon/pull/7)]
