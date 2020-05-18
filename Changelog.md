@@ -5,4 +5,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 
-* TODO
+*Fixed user input when prompt. [[#6](https://github.com/zutmkr/dorothysDungeon/pull/6)]
